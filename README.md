@@ -1,6 +1,6 @@
-# rsuhendra-snowfly_scripts
+# snowfly-analysis
 
-Bioinformatics scripts and analysis pipelines for the *Chionea alexandriana* (snowfly) genome project and comparative genomics of cold-tolerant dipterans. This repository covers the full workflow from genome assembly QC through functional annotation and gene family evolution analysis, with a focus on identifying molecular adaptations to cold environments.
+Analysis pipelines for the *Chionea alexandriana* (snowfly) project and comparative genomics. This repository covers functional annotation and gene family evolution analysis, with a focus on identifying molecular adaptations to cold environments.
 
 **Key species:** *Chionea alexandriana* (snowfly), *Belgica antarctica*, *Nephrotoma* spp., *Chironomus* spp., *Drosophila melanogaster*, *Anopheles gambiae*, *Aedes aegypti*, *Culex quinquefasciatus*
 
@@ -20,8 +20,8 @@ Genome completeness assessment using BUSCO against the diptera and insecta linea
 ### `cafe/`
 Gene family expansion and contraction analysis using CAFE5. Includes scripts to convert OrthoFinder HOG counts to CAFE-formatted input (`orthofinder_to_cafe.R`), run CAFE5 with a fixed lambda (`caferun.sh`), process output to extract significantly expanded/contracted families per species or species pairs, and annotate results with GO terms, InterPro domains, SwissProt descriptions, AFP overlap, and expression values. Results focus on *Chionea alexandriana*- and *Belgica antarctica*-specific gene family changes.
 
-### `orthofinder/`
-OrthoFinder run for inferring orthogroups and hierarchical orthogroups (HOGs) across the dipteran species set. Input protein FASTAs are stored in `data/`. Results feed into the CAFE and downstream functional analyses.
+### `orthofinder.sh`
+SLURM job script for running OrthoFinder across all study species protein FASTAs. Infers orthogroups and hierarchical orthogroups (HOGs); output feeds into the CAFE pipeline.
 
 ### `iprscan.sh`
 SLURM job script for running InterProScan (PANTHER + Pfam) on protein FASTAs to generate functional domain annotations and GO terms for the study species.
@@ -33,5 +33,3 @@ SLURM job script for running InterProScan (PANTHER + Pfam) on protein FASTAs to 
 - **Python:** BioPython, pandas, numpy, keras, matplotlib, goatools
 - **R:** ape, data.table, rstudioapi
 - **Tools:** OrthoFinder, CAFE5, InterProScan 5, BlobTools, BUSCO, seqtk, samtools
-- **Environment:** Conda environments (`funcanno`, `btk_env`, `augusco`)
-- **Cluster:** SLURM (Northwestern Quest HPC, allocation p31669)

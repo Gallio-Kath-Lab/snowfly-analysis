@@ -30,4 +30,3 @@ pred, names = predict_AFP('Chionea_alexandriana.nostopx.fa')
 ## Dependencies
 
 - `keras`, `BioPython`, `numpy`, `pandas`, `matplotlib`
-- Pre-trained model file: `model.h5` (not included in repo, download from AFP-LSE repository)
