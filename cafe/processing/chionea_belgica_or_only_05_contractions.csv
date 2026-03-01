@@ -1,0 +1,4 @@
+#FamilyID,pval1,pval2,change1,change2,genes1,genes2,genes3
+N0.HOG0000007,0.0212722,1.18208e-05,-2,-5,mikado.HiC_scaffold_3G443.1,transcript_IU25_12937-mRNA-1,"transcript_AGAP028034-RA, transcript_AGAP028149-RA, transcript_AGAP005265-RA, transcript_AGAP005264-RA, transcript_AGAP005266-RA, transcript_AGAP011193-RA"
+N0.HOG0000097,0.018511,1.87218e-06,-3,-6,"mikado.HiC_scaffold_1G3655.1, mikado.HiC_scaffold_1G3658.1, mikado.HiC_scaffold_1G3657.1, mikado.HiC_scaffold_3G6800.1",transcript_IU25_12928-mRNA-1,"transcript_AGAP029784-RA, transcript_AGAP029782-RA, transcript_AGAP012697-RA, transcript_AGAP029623-RA, transcript_AGAP029785-RA, transcript_AGAP012647-RA, transcript_AGAP029463-RA, transcript_AGAP012648-RA"
+N0.HOG0000435,0.0212722,0.000567097,-2,-3,mikado.HiC_scaffold_3G3333.1,,"transcript_AGAP013020-RA, transcript_AGAP001707-RA, transcript_AGAP028471-RA"

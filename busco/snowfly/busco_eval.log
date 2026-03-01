@@ -1,0 +1,81 @@
+2024-03-17 18:00:32 INFO:	***** Start a BUSCO v5.4.6 analysis, current time: 03/17/2024 18:00:32 *****
+2024-03-17 18:00:32 INFO:	Configuring BUSCO with local environment
+2024-03-17 18:00:32 INFO:	Mode is proteins
+2024-03-17 18:00:32 INFO:	'Force' option selected; overwriting previous results directory
+2024-03-17 18:00:46 INFO:	Downloading information on latest versions of BUSCO data...
+2024-03-17 18:00:49 INFO:	Input file is /projects/b1020/Richard/snowfly/mikado/mikado.keep1.aa
+2024-03-17 18:00:50 INFO:	Running BUSCO using lineage dataset diptera_odb10 (eukaryota, 2024-01-08)
+2024-03-17 18:00:50 INFO:	***** Run HMMER on gene sequences *****
+2024-03-17 18:00:50 INFO:	Running 3285 job(s) on hmmsearch, starting at 03/17/2024 18:00:50
+2024-03-17 18:01:02 INFO:	[hmmsearch]	329 of 3285 task(s) completed
+2024-03-17 18:01:14 INFO:	[hmmsearch]	657 of 3285 task(s) completed
+2024-03-17 18:01:25 INFO:	[hmmsearch]	986 of 3285 task(s) completed
+2024-03-17 18:01:35 INFO:	[hmmsearch]	1314 of 3285 task(s) completed
+2024-03-17 18:01:46 INFO:	[hmmsearch]	1643 of 3285 task(s) completed
+2024-03-17 18:01:56 INFO:	[hmmsearch]	1971 of 3285 task(s) completed
+2024-03-17 18:02:04 INFO:	[hmmsearch]	2300 of 3285 task(s) completed
+2024-03-17 18:02:12 INFO:	[hmmsearch]	2628 of 3285 task(s) completed
+2024-03-17 18:02:19 INFO:	[hmmsearch]	2957 of 3285 task(s) completed
+2024-03-17 18:03:07 INFO:	[hmmsearch]	3285 of 3285 task(s) completed
+2024-03-17 18:03:10 INFO:	
+
+	--------------------------------------------------
+	|Results from dataset diptera_odb10               |
+	--------------------------------------------------
+	|C:92.9%[S:86.0%,D:6.9%],F:0.9%,M:6.2%,n:3285     |
+	|3050	Complete BUSCOs (C)                       |
+	|2824	Complete and single-copy BUSCOs (S)       |
+	|226	Complete and duplicated BUSCOs (D)        |
+	|31	Fragmented BUSCOs (F)                     |
+	|204	Missing BUSCOs (M)                        |
+	|3285	Total BUSCO groups searched               |
+	--------------------------------------------------
+2024-03-17 18:03:10 INFO:	BUSCO analysis done. Total running time: 141 seconds
+2024-03-17 18:03:10 INFO:	Results written in /projects/b1020/Richard/snowfly/mikado/busco/busco_eval_diptera
+2024-03-17 18:03:10 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2024-03-17 18:03:10 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+
+real	2m57.409s
+user	31m36.316s
+sys	1m28.771s
+2024-03-17 18:03:10 INFO:	***** Start a BUSCO v5.4.6 analysis, current time: 03/17/2024 18:03:10 *****
+2024-03-17 18:03:10 INFO:	Configuring BUSCO with local environment
+2024-03-17 18:03:10 INFO:	Mode is proteins
+2024-03-17 18:03:10 INFO:	'Force' option selected; overwriting previous results directory
+2024-03-17 18:03:14 INFO:	Downloading information on latest versions of BUSCO data...
+2024-03-17 18:03:16 INFO:	Input file is /projects/b1020/Richard/snowfly/mikado/mikado.keep1.aa
+2024-03-17 18:03:17 INFO:	Running BUSCO using lineage dataset insecta_odb10 (eukaryota, 2024-01-08)
+2024-03-17 18:03:17 INFO:	***** Run HMMER on gene sequences *****
+2024-03-17 18:03:17 INFO:	Running 1367 job(s) on hmmsearch, starting at 03/17/2024 18:03:17
+2024-03-17 18:03:20 INFO:	[hmmsearch]	137 of 1367 task(s) completed
+2024-03-17 18:03:23 INFO:	[hmmsearch]	411 of 1367 task(s) completed
+2024-03-17 18:03:25 INFO:	[hmmsearch]	547 of 1367 task(s) completed
+2024-03-17 18:03:29 INFO:	[hmmsearch]	684 of 1367 task(s) completed
+2024-03-17 18:03:33 INFO:	[hmmsearch]	821 of 1367 task(s) completed
+2024-03-17 18:03:38 INFO:	[hmmsearch]	957 of 1367 task(s) completed
+2024-03-17 18:03:42 INFO:	[hmmsearch]	1094 of 1367 task(s) completed
+2024-03-17 18:03:46 INFO:	[hmmsearch]	1231 of 1367 task(s) completed
+2024-03-17 18:04:22 INFO:	[hmmsearch]	1367 of 1367 task(s) completed
+2024-03-17 18:04:24 INFO:	
+
+	--------------------------------------------------
+	|Results from dataset insecta_odb10               |
+	--------------------------------------------------
+	|C:97.1%[S:89.1%,D:8.0%],F:0.9%,M:2.0%,n:1367     |
+	|1327	Complete BUSCOs (C)                       |
+	|1218	Complete and single-copy BUSCOs (S)       |
+	|109	Complete and duplicated BUSCOs (D)        |
+	|12	Fragmented BUSCOs (F)                     |
+	|28	Missing BUSCOs (M)                        |
+	|1367	Total BUSCO groups searched               |
+	--------------------------------------------------
+2024-03-17 18:04:24 INFO:	BUSCO analysis done. Total running time: 67 seconds
+2024-03-17 18:04:24 INFO:	Results written in /projects/b1020/Richard/snowfly/mikado/busco/busco_eval_insecta
+2024-03-17 18:04:24 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2024-03-17 18:04:24 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+
+real	1m14.067s
+user	10m46.383s
+sys	0m44.359s

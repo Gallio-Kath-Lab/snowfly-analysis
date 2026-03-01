@@ -1,0 +1,129 @@
+/var/spool/slurmd/job8419439/slurm_script: line 14: activate: No such file or directory
+2023-04-25 17:52:23 INFO:	***** Start a BUSCO v5.4.3 analysis, current time: 04/25/2023 17:52:23 *****
+2023-04-25 17:52:23 INFO:	Configuring BUSCO with local environment
+2023-04-25 17:52:23 INFO:	Mode is genome
+2023-04-25 17:52:23 INFO:	Downloading information on latest versions of BUSCO data...
+2023-04-25 17:52:26 INFO:	Input file is /projects/b1020/Richard/snowfly/data/Chionea.hifiasm.batch2.15x.v210311.-l3-s0.5.asm.p_ctg_HiC.fasta
+2023-04-25 17:52:26 INFO:	Downloading file 'https://busco-data.ezlab.org/v5/data/lineages/diptera_odb10.2020-08-05.tar.gz'
+2023-04-25 17:52:38 INFO:	Decompressing file '/projects/b1020/Richard/snowfly/data/busco_downloads/lineages/diptera_odb10.tar.gz'
+2023-04-25 17:53:10 INFO:	Running BUSCO using lineage dataset diptera_odb10 (eukaryota, 2020-08-05)
+2023-04-25 17:53:10 INFO:	Running 1 job(s) on bbtools, starting at 04/25/2023 17:53:10
+2023-04-25 17:53:15 INFO:	[bbtools]	1 of 1 task(s) completed
+2023-04-25 17:53:15 INFO:	Running 1 job(s) on metaeuk, starting at 04/25/2023 17:53:15
+2023-04-25 18:02:13 INFO:	[metaeuk]	1 of 1 task(s) completed
+2023-04-25 18:02:20 INFO:	***** Run HMMER on gene sequences *****
+2023-04-25 18:02:20 INFO:	Running 3285 job(s) on hmmsearch, starting at 04/25/2023 18:02:20
+2023-04-25 18:02:28 INFO:	[hmmsearch]	329 of 3285 task(s) completed
+2023-04-25 18:02:34 INFO:	[hmmsearch]	657 of 3285 task(s) completed
+2023-04-25 18:02:39 INFO:	[hmmsearch]	986 of 3285 task(s) completed
+2023-04-25 18:02:44 INFO:	[hmmsearch]	1314 of 3285 task(s) completed
+2023-04-25 18:02:49 INFO:	[hmmsearch]	1643 of 3285 task(s) completed
+2023-04-25 18:02:53 INFO:	[hmmsearch]	1971 of 3285 task(s) completed
+2023-04-25 18:02:57 INFO:	[hmmsearch]	2300 of 3285 task(s) completed
+2023-04-25 18:03:00 INFO:	[hmmsearch]	2628 of 3285 task(s) completed
+2023-04-25 18:03:04 INFO:	[hmmsearch]	2957 of 3285 task(s) completed
+2023-04-25 18:03:19 INFO:	[hmmsearch]	3285 of 3285 task(s) completed
+2023-04-25 18:03:34 INFO:	Extracting missing and fragmented buscos from the file refseq_db.faa...
+2023-04-25 18:03:35 INFO:	Running 1 job(s) on metaeuk, starting at 04/25/2023 18:03:35
+2023-04-25 18:16:10 INFO:	[metaeuk]	1 of 1 task(s) completed
+2023-04-25 18:16:12 INFO:	***** Run HMMER on gene sequences *****
+2023-04-25 18:16:12 INFO:	Running 271 job(s) on hmmsearch, starting at 04/25/2023 18:16:12
+2023-04-25 18:16:15 INFO:	[hmmsearch]	28 of 271 task(s) completed
+2023-04-25 18:16:15 INFO:	[hmmsearch]	55 of 271 task(s) completed
+2023-04-25 18:16:15 INFO:	[hmmsearch]	82 of 271 task(s) completed
+2023-04-25 18:16:15 INFO:	[hmmsearch]	109 of 271 task(s) completed
+2023-04-25 18:16:15 INFO:	[hmmsearch]	136 of 271 task(s) completed
+2023-04-25 18:16:15 INFO:	[hmmsearch]	163 of 271 task(s) completed
+2023-04-25 18:16:15 INFO:	[hmmsearch]	163 of 271 task(s) completed
+2023-04-25 18:16:15 INFO:	[hmmsearch]	190 of 271 task(s) completed
+2023-04-25 18:16:15 INFO:	[hmmsearch]	217 of 271 task(s) completed
+2023-04-25 18:16:16 INFO:	[hmmsearch]	271 of 271 task(s) completed
+2023-04-25 18:16:34 INFO:	Validating exons and removing overlapping matches
+2023-04-25 18:16:52 INFO:	Results:	C:93.1%[S:86.1%,D:7.0%],F:1.2%,M:5.7%,n:3285	   
+
+2023-04-25 18:17:18 INFO:	
+
+	--------------------------------------------------
+	|Results from dataset diptera_odb10               |
+	--------------------------------------------------
+	|C:93.1%[S:86.1%,D:7.0%],F:1.2%,M:5.7%,n:3285     |
+	|3058	Complete BUSCOs (C)                       |
+	|2827	Complete and single-copy BUSCOs (S)       |
+	|231	Complete and duplicated BUSCOs (D)        |
+	|39	Fragmented BUSCOs (F)                     |
+	|188	Missing BUSCOs (M)                        |
+	|3285	Total BUSCO groups searched               |
+	--------------------------------------------------
+2023-04-25 18:17:18 INFO:	BUSCO analysis done. Total running time: 1492 seconds
+2023-04-25 18:17:18 INFO:	Results written in /projects/b1020/Richard/snowfly/data/busco_eval_diptera
+2023-04-25 18:17:18 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2023-04-25 18:17:18 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+
+real	25m6.816s
+user	303m44.159s
+sys	11m43.261s
+2023-04-25 18:17:19 INFO:	***** Start a BUSCO v5.4.3 analysis, current time: 04/25/2023 18:17:19 *****
+2023-04-25 18:17:19 INFO:	Configuring BUSCO with local environment
+2023-04-25 18:17:19 INFO:	Mode is genome
+2023-04-25 18:17:19 INFO:	Downloading information on latest versions of BUSCO data...
+2023-04-25 18:17:22 INFO:	Input file is /projects/b1020/Richard/snowfly/data/Chionea.hifiasm.batch2.15x.v210311.-l3-s0.5.asm.p_ctg_HiC.fasta
+2023-04-25 18:17:22 INFO:	Downloading file 'https://busco-data.ezlab.org/v5/data/lineages/insecta_odb10.2020-09-10.tar.gz'
+2023-04-25 18:17:39 INFO:	Decompressing file '/projects/b1020/Richard/snowfly/data/busco_downloads/lineages/insecta_odb10.tar.gz'
+2023-04-25 18:17:52 INFO:	Running BUSCO using lineage dataset insecta_odb10 (eukaryota, 2020-09-10)
+2023-04-25 18:17:52 INFO:	Running 1 job(s) on bbtools, starting at 04/25/2023 18:17:52
+2023-04-25 18:17:57 INFO:	[bbtools]	1 of 1 task(s) completed
+2023-04-25 18:17:58 INFO:	Running 1 job(s) on metaeuk, starting at 04/25/2023 18:17:58
+2023-04-25 18:32:16 INFO:	[metaeuk]	1 of 1 task(s) completed
+2023-04-25 18:32:22 INFO:	***** Run HMMER on gene sequences *****
+2023-04-25 18:32:22 INFO:	Running 1367 job(s) on hmmsearch, starting at 04/25/2023 18:32:22
+2023-04-25 18:32:25 INFO:	[hmmsearch]	137 of 1367 task(s) completed
+2023-04-25 18:32:25 INFO:	[hmmsearch]	274 of 1367 task(s) completed
+2023-04-25 18:32:26 INFO:	[hmmsearch]	411 of 1367 task(s) completed
+2023-04-25 18:32:27 INFO:	[hmmsearch]	547 of 1367 task(s) completed
+2023-04-25 18:32:28 INFO:	[hmmsearch]	684 of 1367 task(s) completed
+2023-04-25 18:32:30 INFO:	[hmmsearch]	821 of 1367 task(s) completed
+2023-04-25 18:32:32 INFO:	[hmmsearch]	957 of 1367 task(s) completed
+2023-04-25 18:32:34 INFO:	[hmmsearch]	1094 of 1367 task(s) completed
+2023-04-25 18:32:35 INFO:	[hmmsearch]	1231 of 1367 task(s) completed
+2023-04-25 18:32:43 INFO:	[hmmsearch]	1367 of 1367 task(s) completed
+2023-04-25 18:32:49 INFO:	Extracting missing and fragmented buscos from the file refseq_db.faa...
+2023-04-25 18:32:51 INFO:	Running 1 job(s) on metaeuk, starting at 04/25/2023 18:32:51
+2023-04-25 18:45:15 INFO:	[metaeuk]	1 of 1 task(s) completed
+2023-04-25 18:45:15 INFO:	***** Run HMMER on gene sequences *****
+2023-04-25 18:45:15 INFO:	Running 33 job(s) on hmmsearch, starting at 04/25/2023 18:45:15
+2023-04-25 18:45:18 INFO:	[hmmsearch]	4 of 33 task(s) completed
+2023-04-25 18:45:18 INFO:	[hmmsearch]	7 of 33 task(s) completed
+2023-04-25 18:45:18 INFO:	[hmmsearch]	10 of 33 task(s) completed
+2023-04-25 18:45:18 INFO:	[hmmsearch]	14 of 33 task(s) completed
+2023-04-25 18:45:18 INFO:	[hmmsearch]	17 of 33 task(s) completed
+2023-04-25 18:45:18 INFO:	[hmmsearch]	20 of 33 task(s) completed
+2023-04-25 18:45:19 INFO:	[hmmsearch]	24 of 33 task(s) completed
+2023-04-25 18:45:19 INFO:	[hmmsearch]	27 of 33 task(s) completed
+2023-04-25 18:45:19 INFO:	[hmmsearch]	30 of 33 task(s) completed
+2023-04-25 18:45:19 INFO:	[hmmsearch]	33 of 33 task(s) completed
+2023-04-25 18:45:26 INFO:	Validating exons and removing overlapping matches
+2023-04-25 18:45:33 INFO:	Results:	C:98.2%[S:90.0%,D:8.2%],F:0.1%,M:1.7%,n:1367	   
+
+2023-04-25 18:45:41 INFO:	
+
+	--------------------------------------------------
+	|Results from dataset insecta_odb10               |
+	--------------------------------------------------
+	|C:98.2%[S:90.0%,D:8.2%],F:0.1%,M:1.7%,n:1367     |
+	|1342	Complete BUSCOs (C)                       |
+	|1230	Complete and single-copy BUSCOs (S)       |
+	|112	Complete and duplicated BUSCOs (D)        |
+	|2	Fragmented BUSCOs (F)                     |
+	|23	Missing BUSCOs (M)                        |
+	|1367	Total BUSCO groups searched               |
+	--------------------------------------------------
+2023-04-25 18:45:41 INFO:	BUSCO analysis done. Total running time: 1700 seconds
+2023-04-25 18:45:41 INFO:	Results written in /projects/b1020/Richard/snowfly/data/busco_eval_insecta
+2023-04-25 18:45:41 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2023-04-25 18:45:41 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+
+real	28m23.335s
+user	389m23.654s
+sys	11m24.167s
